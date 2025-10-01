@@ -1,0 +1,2 @@
+# Modeling-Collaborative-Learning-in-Classrooms-using-Multi-Agent-Systems
+This project explores the application of multi-agent systems in education by simulating collaborative learning dynamics in a classroom. Student agents are modeled with individual knowledge levels and can improve through self-study or peer collaboration. A teacher agent is introduced to guide weaker students, simulating real-world intervention.
